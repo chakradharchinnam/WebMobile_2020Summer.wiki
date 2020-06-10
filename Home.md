@@ -51,5 +51,5 @@ Chakradhar Chinnam
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Documenation/9.PNG)
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Documenation/9.1.PNG)
 ### 10. Sync both local repositories with the source and documentation folders with the remote repository
-https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Documenation/10.PNG
-https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Documenation/10.1.PNG
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Documenation/10.PNG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Documenation/10.1.PNG)
