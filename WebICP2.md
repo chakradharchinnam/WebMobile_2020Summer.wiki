@@ -1,13 +1,13 @@
 1. Created an HTML document that contains 
-* 1 paragraphs 
-* • Headings 
-* • unordered list 
-* • ordered list 
-* • at least two div & span elements 
-* • at least four block and inline elements 
-* • images at appropriate locations in the HTML file and should be clickable, i.e., when you click the image, it should 
-*   redirect you to the location of the image in a new tab 
-* • any relevant video/YouTube video. The video should have controls like play, pause, etc.
+* paragraphs 
+* Headings 
+* unordered list 
+* ordered list 
+* at least two div & span elements 
+* at least four block and inline elements 
+* images at appropriate locations in the HTML file and should be clickable, i.e., when you click the image, it should 
+* redirect you to the location of the image in a new tab 
+* any relevant video/YouTube video. The video should have controls like play, pause, etc.
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP2/Documentation/1.1.JPG)
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP2/Documentation/1.2.JPG)
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP2/Documentation/output1.JPG)
