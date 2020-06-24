@@ -8,7 +8,7 @@ So lets see the process:
 ### 2.this the new component html page created using  _ng generate component_ in  terminal 
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP5/Documentation/todoshtml.JPG)
 ### 3.this is the css for the todo application 
-[](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP5/Documentation/todoscss.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP5/Documentation/todoscss.JPG)
 ### 4.this is the type script used for todo application 
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP5/Documentation/todoscomponent.JPG)
 ### 5.this the specifications file for the application 
