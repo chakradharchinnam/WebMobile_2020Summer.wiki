@@ -12,7 +12,7 @@ So lets see the process:
 ### 4.this is the type script used for todo application 
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP5/Documentation/todoscomponent.JPG)
 ### 5.this the specifications file for the application 
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP5/Documentation/componentspecs.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP5/Documentation/componentsspecs.JPG)
 ### 6.this is the application file which our todo application is linked
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP5/Documentation/app1.JPG)
 ### 7.this is the module file for the todo application
