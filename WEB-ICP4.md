@@ -10,7 +10,7 @@ css Code:
 this is java script file
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/1js.JPG)
 this is the look of website
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/website1.JPG)
+![](https://raw.githubusercontent.com/chakradharchinnam/WebMobile_2020Summer/master/Web%20ICP4/Documenation/output1.JPG)
 
 ## Git User Finder
 Created an app which makes the call to the GitHubAPI and displays the following user's account details when any user searched by username.
@@ -23,6 +23,6 @@ this is the java script file
 this is the jquery
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/jquery.JPG)
 this is the look of website
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/website2.JPG)
+![](https://raw.githubusercontent.com/chakradharchinnam/WebMobile_2020Summer/master/Web%20ICP4/Documenation/output2.JPG)
                                            
                                                     # Thank You!
