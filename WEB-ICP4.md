@@ -15,13 +15,13 @@ this is the look of website
 ## Git User Finder
 Created an app which makes the call to the GitHubAPI and displays the following user's account details when any user searched by username.
 This is the Html code
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/git1.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/1html.JPG)
 this is the css file
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/gitcss.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/1css.JPG)
 this is the java script file
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/gitscript.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/1js.JPG)
 this is the jquery
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/jquery.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP4/Documenation/1jquery.JPG)
 this is the look of website
 ![](https://raw.githubusercontent.com/chakradharchinnam/WebMobile_2020Summer/master/Web%20ICP4/Documenation/output2.JPG)
                                            
