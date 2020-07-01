@@ -11,7 +11,7 @@
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP7/Documentation/7.JPG)
 ### We enter the credentials 
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP7/Documentation/4.JPG)
-### After saving data e can see the results what we gave
+### After saving data we can see the results what we gave.
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP7/Documentation/5.JPG)
 ### 5. In mongodb the values are saved.
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20ICP7/Documentation/6.JPG)
