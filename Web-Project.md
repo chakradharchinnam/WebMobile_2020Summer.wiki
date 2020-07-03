@@ -4,7 +4,7 @@
 ## So in the front end we enter the city name as the input and then its calls the apis and shows us the details.
 ## This is the component html file
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20Project/Documentation/1.JPG) 
-##This is the css file
+## This is the css file
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20Project/Documentation/2.JPG)
 ## This is app.js file
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Web%20Project/Documentation/3.JPG)
