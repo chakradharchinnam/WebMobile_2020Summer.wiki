@@ -18,11 +18,16 @@ This is Summary xml file
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP%202/Documentaton/5.JPG)
 this is summary java file
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP%202/Documentaton/6.JPG)
+
 This is the icon of the app created 
+
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP%202/Documentaton/icon.JPG)
 this is the ordering of pizza 
+
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP%202/Documentaton/orderin.JPG)
 This is the summary of what we ordered
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP%202/Documentaton/gmail.JPG)
-This is order sent to our gmail
+
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP%202/Documentaton/summary.JPG)
+This is order sent to our gmail
+
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP%202/Documentaton/gmail.JPG)
