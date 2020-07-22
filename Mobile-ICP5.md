@@ -15,8 +15,7 @@ These are the xml files:
 These are the java files for these xml files:
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/6.JPG)
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/7.JPG)
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/
-Documentation/8.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/8.JPG)
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/9.JPG)
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/10.JPG)
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/11.JPG)
@@ -37,6 +36,14 @@ As the app has google-services.jsonfrom another user having an unpaid account, w
 These are the xml files:
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/16.JPG)
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/17.JPG)
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/15.JPG)
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/15.JPG)
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/15.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/18.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/19.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/20.JPG)
+
+These are the java files for xml files:
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/20.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/20.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/20.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/20.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/20.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP5/Documentation/20.JPG)
