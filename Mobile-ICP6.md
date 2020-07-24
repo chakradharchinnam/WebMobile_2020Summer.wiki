@@ -12,7 +12,7 @@
 ## This is the java file:
 ![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP6/Documentation/1.JPG)
 ## This is the Output:
-![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP6/Documentation/output.JPG)
+![](https://github.com/chakradharchinnam/WebMobile_2020Summer/blob/master/Mobile%20ICP6/Documentation/output.jpg)
 
 
                                                                     # Thankyou
